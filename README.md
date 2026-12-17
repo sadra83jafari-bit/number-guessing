@@ -3,6 +3,7 @@
 یک بازی ساده حدس اعداد که با استفاده از HTML، CSS و JavaScript ساخته شده است.
 
 ## درباره پروژه
+پروژه در نسخه اول رسپانسیو نیست
 این پروژه به‌عنوان یک تمرین برای یادگیری و تقویت مهارت‌های JavaScript ساخته شده است.
 
 ## تکنولوژی‌های استفاده‌شده
@@ -24,6 +25,7 @@
 A simple number guessing game built with HTML, CSS, and JavaScript.
 
 ## About
+The first version of this project is not responsive yet.
 This project was created as a JavaScript practice exercise to improve my programming and problem-solving skills.
 
 ## Technologies
