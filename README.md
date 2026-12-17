@@ -19,7 +19,7 @@
 
 ## هدف پروژه
 این پروژه بخشی از مسیر یادگیری و پیشرفت من در توسعه فرانت‌اند است.
-
+مشاهده انلاین پروژه (https://sadra83jafari-bit.github.io/number-guessing/)
 # Number Guessing Game – Version 1 🎯
 
 A simple number guessing game built with HTML, CSS, and JavaScript.
@@ -40,3 +40,4 @@ This project was created as a JavaScript practice exercise to improve my program
 
 ## Purpose
 This project is part of my journey to improve my frontend development skills.
+View Project Online (/https://sadra83jafari-bit.github.io/number-guessing)
